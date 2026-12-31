@@ -1,0 +1,38 @@
+Written 2026-12-31 22:27 UTC
+Equity $100,000.00   cash $100,000.00
+  DESK-****** 2026-12-30T15:32 buy  BTC/USD   $3,400.00 expired no reply
+======================================================================
+DESK REPORT
+======================================================================
+Journal: 1830 calls since 2026-11-09 (52.1 days)
+
+CHART BOT - did prices do what it said?
+  said BUY                            144 calls   45.8% up after 24h  avg -0.60% (24h)  -0.07% (4h)
+    buy, confidence 0.0-0.6            10 calls   70.0% up after 24h  avg +2.89% (24h)  -0.59% (4h)
+    buy, confidence 0.6-0.7            67 calls   43.3% up after 24h  avg -0.85% (24h)  +0.18% (4h)
+    buy, confidence 0.7-0.8            58 calls   46.6% up after 24h  avg -0.72% (24h)  -0.15% (4h)
+    buy, confidence 0.8-1.0             9 calls   33.3% up after 24h  avg -1.79% (24h)  -0.82% (4h)
+  said HOLD (baseline)               1668 calls   42.4% up after 24h  avg -1.03% (24h)  -0.28% (4h)
+  -> BUY should beat HOLD, and higher confidence should do better.
+
+SKEPTIC - were its vetoes right?
+  vetoed (want: low or negative)      133 calls   43.6% up after 24h  avg -0.87% (24h)  -0.02% (4h)
+  approved (want: positive)             1 calls  100.0% up after 24h  avg +0.53% (24h)  -1.28% (4h)
+
+NEWS BOT - did sentiment point the right way?
+  stock   263 strong calls,  52.5% pointed the right way (50% = coin flip)
+  crypto  292 strong calls,  64.7% pointed the right way (50% = coin flip)
+
+TRADES
+  0 closed (0 wins), 0 open, closed P/L $+0.00
+
+ACCOUNT vs JUST HOLDING SPY
+  desk +0.00%   SPY -3.94%   worst drop 0.00%
+
+GO-LIVE BAR
+  [PASS] 3+ weeks on paper                52 days
+  [ -- ] 15+ closed trades                0
+  [PASS] beat holding SPY                 +0.00% vs -3.94%
+  [PASS] worst drop under 10%             0.00%
+  [ -- ] ahead without best two trades    $+0.00
+  => Not yet. Stay on paper.
